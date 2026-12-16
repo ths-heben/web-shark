@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex, nofollow">
-<title>{{ if is_homepage }}304shark.info – {{ title }}{{ else }}{{ title }} – 304shark.info{{ /if }}</title>
+<title>{{ if id == "home" }}304shark.info – {{ title }}{{ else }}{{ title }} – 304shark.info{{ /if }}</title>
 {{ if beschreibung }}<meta name="description" content="{{ beschreibung | sanitize }}">{{ /if }}
 <meta name="theme-color" content="#0D1B2A">
 <link rel="preload" href="{{ link to="/site/fonts/inter-tight-latin-600-normal.woff2" }}" as="font" type="font/woff2" crossorigin>
