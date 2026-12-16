@@ -1,0 +1,6 @@
+title: Shark-Treffen
+route: treffen/{slug}
+sort_by: nr
+sort_dir: desc
+template: treffen/show
+layout: layout

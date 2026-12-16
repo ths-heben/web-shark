@@ -1,0 +1,6 @@
+title: SHARK-Modelle
+route: shark/{slug}
+structure:
+  max_depth: 1
+template: modelle/show
+layout: layout

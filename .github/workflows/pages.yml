@@ -1,5 +1,6 @@
-name: Deploy preview to GitHub Pages
+name: Build and deploy to GitHub Pages
 
+# Builds the Statamic site as static HTML (statamic/ssg) and publishes it on GitHub Pages.
 on:
   push:
     branches: [main]
@@ -15,16 +16,33 @@ concurrency:
   cancel-in-progress: true
 
 jobs:
+  build:
+    runs-on: ubuntu-latest
+    env:
+      APP_URL: https://ths-heben.github.io/web-shark
+    steps:
+      - uses: actions/checkout@v4
+      - uses: shivammathur/setup-php@v2
+        with:
+          php-version: '8.3'
+          extensions: gd, intl, exif, zip
+      - name: Install dependencies
+        run: composer install --no-dev --no-interaction --prefer-dist --no-progress --optimize-autoloader
+      - name: Prepare environment
+        run: cp .env.example .env && php artisan key:generate
+      - name: Generate static site
+        run: ./build.sh
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: storage/app/static/web-shark
+
   deploy:
+    needs: build
     runs-on: ubuntu-latest
     environment:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/configure-pages@v5
-      - uses: actions/upload-pages-artifact@v3
-        with:
-          path: preview
       - id: deployment
         uses: actions/deploy-pages@v4

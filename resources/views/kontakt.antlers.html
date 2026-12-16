@@ -1,0 +1,23 @@
+{{ partial:abschnitte }}
+<section style="padding-bottom:var(--section)">
+<div class="wrap split split--top">
+<div style="flex:2 1 560px">
+<form class="form" data-preview novalidate>
+<div><label for="f-name">Name</label><input id="f-name" name="name" autocomplete="name" required></div>
+<div><label for="f-mail">E-Mail</label><input id="f-mail" name="email" type="email" autocomplete="email" required></div>
+<div><label for="f-topic">Worum geht es?</label><input id="f-topic" name="topic" placeholder="z. B. Frage zum 304 MS, Geschichte, Shark-Treffen"></div>
+<div><label for="f-msg">Nachricht</label><textarea id="f-msg" name="message" required></textarea>
+<p class="hint" style="margin-top:8px">Fotos für eine Geschichte schickst du am besten per E-Mail – bitte nur eigene Bilder oder solche, für die du die Erlaubnis hast.</p></div>
+<div><button class="btn" type="submit">Nachricht senden</button></div>
+<p class="notice" id="form-msg" tabindex="-1" hidden>Dies ist die Vorschau der neuen Website – das Formular wird mit dem Launch freigeschaltet. Bis dahin bitte direkt per E-Mail oder Telefon.</p>
+</form>
+</div>
+<aside class="contact-card" style="flex:1 1 320px">
+{{ kontakt_bild }}<img src="{{ glide:url width="192" height="192" fit="crop_focal" }}" alt="{{ kontakt_name }}">{{ /kontakt_bild }}
+<h2 class="h3">{{ kontakt_name }}</h2>
+<p style="color:var(--muted);margin:4px 0 20px">{{ kontakt_info }}</p>
+<p class="mono" style="font-size:15px;margin:0 0 8px">{{ kontakt_mail }}</p>
+<p class="mono" style="font-size:15px;margin:0">{{ kontakt_tel }}</p>
+</aside>
+</div>
+</section>

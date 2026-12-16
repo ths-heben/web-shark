@@ -1,0 +1,11 @@
+tree:
+- id: nav-shark
+  entry: shark
+- id: nav-twin
+  entry: twin-shark
+- id: nav-treffen
+  entry: treffen
+- id: nav-geschichten
+  entry: geschichten
+- id: nav-kontakt
+  entry: kontakt

@@ -1,0 +1,36 @@
+title: Modell
+tabs:
+  main:
+    display: Inhalt
+    sections:
+    - fields:
+      - handle: title
+        field:
+          type: text
+          display: Name (z. B. 304S)
+          required: true
+      - handle: kuerzel
+        field:
+          type: text
+          display: Kürzel auf Karten (z. B. 304 MS)
+      - handle: kartentitel
+        field:
+          type: text
+          display: Titel auf Karten
+      - handle: kartentext
+        field:
+          type: textarea
+          display: Text auf Karten
+      - import: abschnitte
+  sidebar:
+    display: Einstellungen
+    sections:
+    - fields:
+      - handle: slug
+        field:
+          type: slug
+          display: Slug
+      - handle: beschreibung
+        field:
+          type: textarea
+          display: Beschreibung für Suchmaschinen

@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>{{ if is_homepage }}304shark.info – {{ title }}{{ else }}{{ title }} – 304shark.info{{ /if }}</title>
+{{ if beschreibung }}<meta name="description" content="{{ beschreibung | sanitize }}">{{ /if }}
+<meta name="theme-color" content="#0D1B2A">
+<link rel="preload" href="{{ link to="/site/fonts/inter-tight-latin-600-normal.woff2" }}" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="{{ link to="/site/site.css" }}">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%230D1B2A'/%3E%3Cpath d='M5 21 Q16 17 27 11 L24 18 Q16 20 5 21Z' fill='%23fff'/%3E%3C/svg%3E">
+</head>
+<body>
+<a class="skip" href="#main">Zum Inhalt springen</a>
+<header class="site-header">
+<div class="wrap">
+<a class="logo" href="{{ link to="/" }}">304<b>SHARK</b><span>.info</span></a>
+<button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav">Menü</button>
+<nav class="nav" id="nav" aria-label="Hauptnavigation">
+<ul>
+{{ nav:haupt }}<li><a href="{{ url }}"{{ if is_current || is_parent }} aria-current="page"{{ /if }}>{{ title }}</a></li>
+{{ /nav:haupt }}</ul>
+</nav>
+</div>
+</header>
+<main id="main">
+{{ template_content }}
+</main>
+<footer class="site-footer">
+<div class="wrap">
+<div style="max-width:440px">
+<a class="logo" href="{{ link to="/" }}">304<b>SHARK</b><span>.info</span></a>
+<p style="margin-top:12px;line-height:1.55">{{ einstellungen:fusszeile_text }}</p>
+</div>
+<nav aria-label="Fußzeile">
+<ul>
+<li><a href="{{ link to="/kontakt" }}">Kontakt</a></li>
+<li><a href="{{ link to="/impressum" }}">Impressum</a></li>
+<li><a href="{{ link to="/datenschutz" }}">Datenschutz</a></li>
+</ul>
+</nav>
+<small>{{ einstellungen:fusszeile_hinweis }}</small>
+</div>
+</footer>
+<script src="{{ link to="/site/site.js" }}"></script>
+</body>
+</html>

@@ -1,0 +1,23 @@
+<section class="hero" style="padding-bottom:40px">
+<div class="wrap" style="display:block">
+<p class="breadcrumb"><a href="{{ link to="/geschichten" }}">Geschichten</a> / {{ eyebrow }}</p>
+<h1 class="display" style="max-width:1000px">{{ title }}</h1>
+{{ if autor }}<div class="byline">
+{{ autor_bild }}<img src="{{ glide:url width="112" height="112" fit="crop_focal" }}" alt="">{{ /autor_bild }}
+<span><b>{{ autor }}</b>{{ autor_info }}</span>
+</div>{{ /if }}
+</div>
+</section>
+<figure class="bleed">
+{{ bild }}<img src="{{ url }}" srcset="{{ glide:url width="800" }} 800w, {{ url }} 2000w" sizes="100vw" alt="{{ bildtext ?? title }}">{{ /bild }}
+{{ if bildtext }}<figcaption class="credit">{{ bildtext }}</figcaption>{{ /if }}
+</figure>
+<section class="section">
+<div class="wrap">
+<div class="prose">{{ inhalt | verweise }}</div>
+{{ if filme }}<div class="videos" style="margin-top:48px">
+{{ filme }}<figure style="margin:0">{{ partial:sets/_video }}<figcaption>{{ titel }}</figcaption></figure>
+{{ /filme }}</div>{{ /if }}
+<p style="margin-top:48px"><a class="link" href="{{ link to="/geschichten" }}">← Alle Geschichten</a></p>
+</div>
+</section>

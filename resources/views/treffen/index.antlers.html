@@ -1,0 +1,29 @@
+{{ partial:abschnitte }}
+<section class="section section--sky" style="padding-top:64px;padding-bottom:64px">
+<div class="wrap split">
+<div class="next" style="background:#fff">
+<span class="mono">Nächstes Treffen</span>
+<strong>{{ einstellungen:treffen_titel }}</strong>
+<span style="color:var(--ink-2)">{{ einstellungen:treffen_text }}</span>
+<a class="link" href="{{ link to="/kontakt" }}" style="margin-top:8px">Interesse anmelden →</a>
+</div>
+<div style="display:flex;gap:20px;align-items:center">
+{{ initiator_bild }}<img src="{{ glide:url width="240" height="240" fit="crop_focal" }}" alt="Gustav Remschnig" loading="lazy" style="width:112px;height:112px;border-radius:50%;object-fit:cover;flex:none">{{ /initiator_bild }}
+<div class="text">{{ initiator_text }}</div>
+</div>
+</div>
+</section>
+<section class="section">
+<div class="wrap">
+<ol class="timeline" reversed>
+{{ collection:treffen sort="nr:desc" }}
+<li id="t{{ nr }}">
+<div class="timeline__no"><b>{{ nr }}</b>{{ jahr }}</div>
+<div><h3><a href="{{ url }}" style="text-decoration:none">{{ title }}</a></h3><p class="when">{{ datum }}{{ if kennung }} · {{ kennung }}{{ /if }}</p>{{ text }}
+<p><a class="link" href="{{ url }}">{{ if galerie }}Zur Bildergalerie →{{ else }}Mehr zum Treffen →{{ /if }}</a></p></div>
+<a href="{{ url }}">{{ bild }}<img src="{{ glide:url width="900" }}" alt="{{ title }}" loading="lazy">{{ /bild }}</a>
+</li>
+{{ /collection:treffen }}
+</ol>
+</div>
+</section>

@@ -1,0 +1,86 @@
+title: Treffen
+tabs:
+  main:
+    display: Inhalt
+    sections:
+    - fields:
+      - handle: title
+        field:
+          type: text
+          display: Ort
+          required: true
+      - handle: nr
+        field:
+          type: integer
+          display: Nummer des Treffens
+      - handle: jahr
+        field:
+          type: text
+          display: Jahr
+      - handle: datum
+        field:
+          type: text
+          display: Datum (z. B. 4.–11. Juli 2026)
+      - handle: kennung
+        field:
+          type: text
+          display: Flugplatz-Kennung (z. B. LOKH)
+      - handle: text
+        field:
+          type: markdown
+          display: Bericht
+      - handle: bild
+        field:
+          type: assets
+          display: Titelfoto
+          container: assets
+          max_files: 1
+      - handle: galerie
+        field:
+          type: grid
+          display: Bildergalerie
+          fields:
+          - handle: bild
+            field:
+              type: assets
+              display: Foto
+              container: assets
+              max_files: 1
+          - handle: text
+            field:
+              type: text
+              display: Bildunterschrift
+          - handle: breit
+            field:
+              type: toggle
+              display: Breit (Panorama)
+      - handle: video_id
+        field:
+          type: text
+          display: YouTube-ID des Films
+      - handle: video_titel
+        field:
+          type: text
+          display: Titel des Films
+      - handle: video_text
+        field:
+          type: textarea
+          display: Text zum Film
+      - handle: video_vorschau
+        field:
+          type: assets
+          display: Vorschaubild zum Film
+          container: assets
+          max_files: 1
+  sidebar:
+    display: Einstellungen
+    sections:
+    - fields:
+      - handle: slug
+        field:
+          type: slug
+          display: Slug
+      - handle: beschreibung
+        field:
+          type: textarea
+          display: Beschreibung für Suchmaschinen

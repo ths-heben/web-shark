@@ -1,0 +1,8 @@
+<section class="section{{ if hellblau }} section--sky{{ /if }}">
+<div class="wrap">
+<div class="head"><h2 class="h2">{{ titel }}</h2>{{ if hinweis }}<span class="mono" style="font-size:13px;color:var(--muted)">{{ hinweis }}</span>{{ /if }}</div>
+<div class="videos">
+{{ filme }}<figure style="margin:0">{{ partial:sets/_video }}<figcaption>{{ titel }}</figcaption></figure>
+{{ /filme }}</div>
+</div>
+</section>

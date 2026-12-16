@@ -1,0 +1,13 @@
+<section class="section{{ if hellblau }} section--sky{{ /if }}">
+<div class="wrap split split--top">
+<div class="stack" style="flex:1 1 420px">
+{{ if eyebrow }}<p class="eyebrow" style="margin:0">{{ eyebrow }}</p>{{ /if }}
+{{ if titel }}<h2 class="h2">{{ titel }}</h2>{{ /if }}
+<div class="text">{{ text | verweise }}</div>
+</div>
+<div style="flex:1 1 420px">
+{{ if listentitel }}<h3 class="h3" style="margin-bottom:12px">{{ listentitel }}</h3>{{ /if }}
+<ul class="list">{{ punkte }}<li>{{ value }}</li>{{ /punkte }}</ul>
+</div>
+</div>
+</section>

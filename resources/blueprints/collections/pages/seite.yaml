@@ -1,0 +1,28 @@
+title: Seite
+tabs:
+  main:
+    display: Inhalt
+    sections:
+    - fields:
+      - handle: title
+        field:
+          type: text
+          display: Titel
+          required: true
+      - import: abschnitte
+      - handle: inhalt
+        field:
+          type: markdown
+          display: Fließtext (für einfache Seiten wie Impressum)
+  sidebar:
+    display: Einstellungen
+    sections:
+    - fields:
+      - handle: slug
+        field:
+          type: slug
+          display: Slug
+      - handle: beschreibung
+        field:
+          type: textarea
+          display: Beschreibung für Suchmaschinen

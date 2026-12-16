@@ -1,0 +1,401 @@
+title: Abschnitte
+fields:
+- handle: abschnitte
+  field:
+    type: replicator
+    display: Abschnitte
+    instructions: Die Seite wird aus diesen Abschnitten zusammengesetzt. Reihenfolge per Drag & Drop.
+    collapse: true
+    sets:
+      inhalt:
+        display: Abschnitte
+        sets:
+          kopf:
+            display: Kopfbereich
+            icon: layout-header
+            fields:
+            - handle: eyebrow
+              field:
+                type: text
+                display: Kleine Zeile oben
+            - handle: titel
+              field:
+                type: text
+                display: Titel
+            - handle: akzent
+              field:
+                type: text
+                display: Titelzusatz in Rot
+            - handle: text
+              field:
+                type: textarea
+                display: Einleitung
+            - handle: varianten
+              field:
+                type: toggle
+                display: Varianten-Umschalter zeigen (nur SHARK-Modelle)
+            - handle: buttons
+              field:
+                type: grid
+                display: Buttons
+                fields:
+                - handle: text
+                  field:
+                    type: text
+                    display: Text
+                - handle: ziel
+                  field:
+                    type: link
+                    display: Link zu
+                - handle: zweitrangig
+                  field:
+                    type: toggle
+                    display: Umrandet statt gefüllt
+          bild:
+            display: Foto in voller Breite
+            icon: media-image-picture-orientation
+            fields:
+            - handle: bild
+              field:
+                type: assets
+                container: assets
+                max_files: 1
+                display: Foto
+            - handle: credit
+              field:
+                type: text
+                display: Bildnachweis / Bildtext
+            - handle: kurz
+              field:
+                type: toggle
+                display: Niedrigere Höhe
+            - handle: position
+              field:
+                type: text
+                display: Bildausschnitt (z. B. center 40%)
+            - handle: zitat
+              field:
+                type: textarea
+                display: Zitat auf dem Foto
+            - handle: zitat_quelle
+              field:
+                type: text
+                display: Quelle des Zitats
+          eckdaten:
+            display: Eckdaten
+            icon: chart-bar
+            fields:
+            - handle: punkte
+              field:
+                type: grid
+                display: Werte
+                fields:
+                - handle: wert
+                  field:
+                    type: text
+                    display: Wert
+                - handle: label
+                  field:
+                    type: text
+                    display: Beschriftung
+          text_bild:
+            display: Text mit Foto
+            icon: layout-split
+            fields:
+            - handle: anker
+              field:
+                type: slug
+                display: Anker (optional)
+                generate: false
+            - handle: eyebrow
+              field:
+                type: text
+                display: Kleine Zeile oben
+            - handle: titel
+              field:
+                type: text
+                display: Titel
+            - handle: text
+              field:
+                type: markdown
+                display: Text
+            - handle: link_text
+              field:
+                type: text
+                display: Linktext
+            - handle: link_url
+              field:
+                type: link
+                display: Link zu
+            - handle: bild
+              field:
+                type: assets
+                container: assets
+                max_files: 1
+                display: Foto
+            - handle: bildtext
+              field:
+                type: text
+                display: Bildunterschrift
+            - handle: bild_links
+              field:
+                type: toggle
+                display: Foto links
+            - handle: hellblau
+              field:
+                type: toggle
+                display: Hellblauer Hintergrund
+          daten:
+            display: Technische Daten
+            icon: table
+            fields:
+            - handle: eyebrow
+              field:
+                type: text
+                display: Kleine Zeile oben
+                default: Technische Daten
+            - handle: titel
+              field:
+                type: text
+                display: Titel
+            - handle: text
+              field:
+                type: textarea
+                display: Text
+            - handle: werte
+              field:
+                type: grid
+                display: Werte
+                fields:
+                - handle: label
+                  field:
+                    type: text
+                    display: Kenngröße
+                - handle: wert
+                  field:
+                    type: text
+                    display: Wert
+                - handle: hervorheben
+                  field:
+                    type: toggle
+                    display: Rot
+            - handle: hinweis
+              field:
+                type: text
+                display: Hinweis
+          merkmale:
+            display: Merkmale
+            icon: list-bullets
+            fields:
+            - handle: titel
+              field:
+                type: text
+                display: Titel
+            - handle: text
+              field:
+                type: textarea
+                display: Einleitung
+            - handle: punkte
+              field:
+                type: grid
+                display: Merkmale
+                fields:
+                - handle: titel
+                  field:
+                    type: text
+                    display: Titel
+                - handle: text
+                  field:
+                    type: textarea
+                    display: Text
+          liste:
+            display: Text mit Liste
+            icon: list-numbers
+            fields:
+            - handle: eyebrow
+              field:
+                type: text
+                display: Kleine Zeile oben
+            - handle: titel
+              field:
+                type: text
+                display: Titel
+            - handle: text
+              field:
+                type: markdown
+                display: Text
+            - handle: listentitel
+              field:
+                type: text
+                display: Listentitel
+            - handle: punkte
+              field:
+                type: list
+                display: Punkte
+            - handle: hellblau
+              field:
+                type: toggle
+                display: Hellblauer Hintergrund
+          karten:
+            display: Modellkarten
+            icon: layout-grid
+            instructions: Ohne eigene Karten werden automatisch die SHARK-Modelle gezeigt.
+            fields:
+            - handle: titel
+              field:
+                type: text
+                display: Titel
+            - handle: hinweis
+              field:
+                type: text
+                display: Hinweis
+            - handle: link_text
+              field:
+                type: text
+                display: Linktext
+            - handle: link_url
+              field:
+                type: link
+                display: Link zu
+            - handle: hellblau
+              field:
+                type: toggle
+                display: Hellblauer Hintergrund
+            - handle: eigene
+              field:
+                type: grid
+                display: Eigene Karten
+                fields:
+                - handle: code
+                  field:
+                    type: text
+                    display: Kürzel
+                - handle: titel
+                  field:
+                    type: text
+                    display: Titel
+                - handle: text
+                  field:
+                    type: textarea
+                    display: Text
+                - handle: ziel
+                  field:
+                    type: link
+                    display: Link zu
+          video:
+            display: Video
+            icon: media-webcam-video
+            fields:
+            - handle: eyebrow
+              field:
+                type: text
+                display: Kleine Zeile oben
+            - handle: titel
+              field:
+                type: text
+                display: Titel
+            - handle: text
+              field:
+                type: markdown
+                display: Text
+            - handle: youtube_id
+              field:
+                type: text
+                display: YouTube-ID (z. B. E3QwR1Hfw0A)
+            - handle: vorschau
+              field:
+                type: assets
+                container: assets
+                max_files: 1
+                display: Vorschaubild
+            - handle: link_text
+              field:
+                type: text
+                display: Linktext
+            - handle: link_url
+              field:
+                type: link
+                display: Link zu
+            - handle: hellblau
+              field:
+                type: toggle
+                display: Hellblauer Hintergrund
+          videos:
+            display: Videogalerie
+            icon: media-film
+            fields:
+            - handle: titel
+              field:
+                type: text
+                display: Titel
+            - handle: hinweis
+              field:
+                type: text
+                display: Hinweis
+            - handle: hellblau
+              field:
+                type: toggle
+                display: Hellblauer Hintergrund
+            - handle: filme
+              field:
+                type: grid
+                display: Filme
+                fields:
+                - handle: youtube_id
+                  field:
+                    type: text
+                    display: YouTube-ID
+                - handle: titel
+                  field:
+                    type: text
+                    display: Titel
+                - handle: vorschau
+                  field:
+                    type: assets
+                    container: assets
+                    max_files: 1
+                    display: Vorschaubild
+          treffen_vorschau:
+            display: Shark-Treffen (Vorschau)
+            icon: calendar
+            instructions: Zeigt das nächste Treffen (aus den Einstellungen) und die letzten drei Treffen.
+            fields:
+            - handle: eyebrow
+              field:
+                type: text
+                display: Kleine Zeile oben
+            - handle: titel
+              field:
+                type: text
+                display: Titel
+            - handle: bild
+              field:
+                type: assets
+                container: assets
+                max_files: 1
+                display: Foto
+            - handle: bildtext
+              field:
+                type: text
+                display: Bildunterschrift
+          geschichten_vorschau:
+            display: Geschichten (Vorschau)
+            icon: book-open
+            instructions: Zeigt die ersten drei Geschichten.
+            fields:
+            - handle: titel
+              field:
+                type: text
+                display: Titel
+            - handle: button_text
+              field:
+                type: text
+                display: Button-Text
+            - handle: button_link
+              field:
+                type: link
+                display: Button-Link
+            - handle: hellblau
+              field:
+                type: toggle
+                display: Hellblauer Hintergrund

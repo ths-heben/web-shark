@@ -1,0 +1,78 @@
+title: Geschichte
+tabs:
+  main:
+    display: Inhalt
+    sections:
+    - fields:
+      - handle: title
+        field:
+          type: text
+          display: Titel
+          required: true
+      - handle: eyebrow
+        field:
+          type: text
+          display: Rubrik (z. B. Bordbuch · Gustav Remschnig)
+      - handle: teaser
+        field:
+          type: textarea
+          display: Kurztext für die Übersicht
+      - handle: bild
+        field:
+          type: assets
+          display: Titelfoto
+          container: assets
+          max_files: 1
+      - handle: bildtext
+        field:
+          type: text
+          display: Bildnachweis
+      - handle: autor
+        field:
+          type: text
+          display: Autor
+      - handle: autor_info
+        field:
+          type: text
+          display: Zeile unter dem Autor
+      - handle: autor_bild
+        field:
+          type: assets
+          display: Foto des Autors
+          container: assets
+          max_files: 1
+      - handle: inhalt
+        field:
+          type: markdown
+          display: Geschichte
+      - handle: filme
+        field:
+          type: grid
+          display: Filme
+          fields:
+          - handle: youtube_id
+            field:
+              type: text
+              display: YouTube-ID
+          - handle: titel
+            field:
+              type: text
+              display: Titel
+          - handle: vorschau
+            field:
+              type: assets
+              display: Vorschaubild
+              container: assets
+              max_files: 1
+  sidebar:
+    display: Einstellungen
+    sections:
+    - fields:
+      - handle: slug
+        field:
+          type: slug
+          display: Slug
+      - handle: beschreibung
+        field:
+          type: textarea
+          display: Beschreibung für Suchmaschinen

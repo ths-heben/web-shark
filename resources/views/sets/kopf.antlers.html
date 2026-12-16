@@ -1,0 +1,17 @@
+<section class="hero">
+<div class="wrap">
+<div class="hero__main">
+{{ if varianten }}<p class="breadcrumb"><a href="{{ link to="/shark" }}">SHARK</a> / {{ page:title }}</p>{{ elseif eyebrow }}<p class="eyebrow eyebrow--muted">{{ eyebrow }}</p>{{ /if }}
+<h1 class="display">{{ titel }}{{ if akzent }} <span style="color:var(--red)">{{ akzent }}</span>{{ /if }}</h1>
+{{ if varianten && text }}<p class="lead" style="margin:20px 0 0;max-width:640px">{{ text }}</p>{{ /if }}
+</div>
+{{ if varianten }}
+<nav class="variants" aria-label="Varianten">{{ collection:modelle }}<a href="{{ url }}"{{ if id == page:id }} aria-current="page"{{ /if }}>{{ title }}</a>{{ /collection:modelle }}</nav>
+{{ elseif text || buttons }}
+<div class="hero__side">
+{{ if text }}<p class="lead" style="margin:0">{{ text }}</p>{{ /if }}
+{{ if buttons }}<div class="btns">{{ buttons }}<a class="btn{{ if zweitrangig }} btn--ghost{{ /if }}" href="{{ link :to="ziel" }}">{{ text }}</a>{{ /buttons }}</div>{{ /if }}
+</div>
+{{ /if }}
+</div>
+</section>

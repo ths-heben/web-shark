@@ -1,0 +1,15 @@
+<section class="section">
+<div class="wrap split split--top">
+<div class="stack" style="flex:1 1 320px">
+{{ if eyebrow }}<p class="eyebrow" style="margin:0">{{ eyebrow }}</p>{{ /if }}
+{{ if titel }}<h2 class="h2">{{ titel }}</h2>{{ /if }}
+{{ if text }}<p class="text" style="margin:0">{{ text }}</p>{{ /if }}
+{{ if hinweis }}<p class="spec-note" style="margin:0">{{ hinweis }}</p>{{ /if }}
+</div>
+<div style="flex:2 1 640px">
+<dl class="spec">
+{{ werte }}<div{{ if hervorheben }} class="hl"{{ /if }}><dt>{{ label }}</dt><dd>{{ wert }}</dd></div>
+{{ /werte }}</dl>
+</div>
+</div>
+</section>

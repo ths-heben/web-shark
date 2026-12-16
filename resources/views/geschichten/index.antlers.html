@@ -1,0 +1,16 @@
+{{ partial:abschnitte }}
+<section style="padding-bottom:var(--section)">
+<div class="wrap">
+{{ collection:geschichten }}
+<article class="story">
+<a href="{{ url }}">{{ bild }}<img src="{{ glide:url width="1200" }}" alt="{{ bildtext ?? title }}" loading="lazy">{{ /bild }}</a>
+<div>
+<p class="eyebrow" style="margin:0">{{ eyebrow }}</p>
+<h2><a href="{{ url }}" style="text-decoration:none">{{ title }}</a></h2>
+<p class="text">{{ teaser }}</p>
+<a class="link" href="{{ url }}">Weiterlesen →</a>
+</div>
+</article>
+{{ /collection:geschichten }}
+</div>
+</section>

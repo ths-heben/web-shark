@@ -1,0 +1,21 @@
+<section class="section">
+<div class="wrap split split--top">
+<div class="stack" style="flex:1 1 380px">
+{{ if eyebrow }}<p class="eyebrow" style="margin:0">{{ eyebrow }}</p>{{ /if }}
+<h2 class="h2">{{ titel }}</h2>
+<div class="next">
+<span class="mono">Nächstes Treffen</span>
+<strong>{{ einstellungen:treffen_titel }}</strong>
+<span style="color:var(--ink-2)">{{ einstellungen:treffen_text }}</span>
+</div>
+<ul class="list">
+{{ collection:treffen sort="nr:desc" limit="3" }}<li><a href="{{ url }}">{{ nr }}. Treffen · {{ title }}</a><span class="mono">{{ jahr }}</span></li>
+{{ /collection:treffen }}</ul>
+<a class="link" href="{{ link to="/treffen" }}">Alle Treffen →</a>
+</div>
+<figure style="margin:0;flex:1 1 520px">
+{{ bild }}<img src="{{ url }}" srcset="{{ glide:url width="800" }} 800w, {{ url }} 2000w" sizes="(max-width:900px) 100vw, 50vw" alt="{{ bildtext }}" loading="lazy" style="width:100%;height:clamp(320px,44vw,600px);object-fit:cover">{{ /bild }}
+{{ if bildtext }}<figcaption style="margin-top:12px;font-size:14px;color:var(--muted)">{{ bildtext }}</figcaption>{{ /if }}
+</figure>
+</div>
+</section>

@@ -1,0 +1,11 @@
+<section class="section{{ if hellblau }} section--sky{{ /if }}">
+<div class="wrap split">
+{{ partial:sets/_video }}
+<div>
+{{ if eyebrow }}<p class="eyebrow">{{ eyebrow }}</p>{{ /if }}
+<h2 class="h2" style="margin-bottom:16px">{{ titel }}</h2>
+<div class="text">{{ text | verweise }}</div>
+{{ if link_text }}<a class="link" href="{{ link :to="link_url" }}">{{ link_text }}</a>{{ /if }}
+</div>
+</div>
+</section>

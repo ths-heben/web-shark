@@ -1,0 +1,34 @@
+title: Treffen-Übersicht
+tabs:
+  main:
+    display: Inhalt
+    sections:
+    - fields:
+      - handle: title
+        field:
+          type: text
+          display: Titel
+          required: true
+      - import: abschnitte
+      - handle: initiator_bild
+        field:
+          type: assets
+          display: Foto Initiator
+          container: assets
+          max_files: 1
+      - handle: initiator_text
+        field:
+          type: markdown
+          display: Text zum Initiator
+  sidebar:
+    display: Einstellungen
+    sections:
+    - fields:
+      - handle: slug
+        field:
+          type: slug
+          display: Slug
+      - handle: beschreibung
+        field:
+          type: textarea
+          display: Beschreibung für Suchmaschinen

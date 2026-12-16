@@ -1,0 +1,5 @@
+default:
+  name: 304shark.info
+  url: '{{ config:app:url }}/'
+  locale: de_DE
+  lang: de

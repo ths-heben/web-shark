@@ -1,0 +1,46 @@
+title: Kontakt
+tabs:
+  main:
+    display: Inhalt
+    sections:
+    - fields:
+      - handle: title
+        field:
+          type: text
+          display: Titel
+          required: true
+      - import: abschnitte
+      - handle: kontakt_name
+        field:
+          type: text
+          display: Name
+      - handle: kontakt_info
+        field:
+          type: text
+          display: Zeile unter dem Namen
+      - handle: kontakt_mail
+        field:
+          type: text
+          display: E-Mail (wie angezeigt)
+      - handle: kontakt_tel
+        field:
+          type: text
+          display: Telefon
+      - handle: kontakt_bild
+        field:
+          type: assets
+          display: Foto
+          container: assets
+          max_files: 1
+  sidebar:
+    display: Einstellungen
+    sections:
+    - fields:
+      - handle: slug
+        field:
+          type: slug
+          display: Slug
+      - handle: beschreibung
+        field:
+          type: textarea
+          display: Beschreibung für Suchmaschinen

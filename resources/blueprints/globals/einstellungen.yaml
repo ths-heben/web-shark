@@ -1,0 +1,22 @@
+title: Einstellungen
+tabs:
+  main:
+    display: Allgemein
+    sections:
+    - fields:
+      - handle: treffen_titel
+        field:
+          type: text
+          display: 'Nächstes Treffen: Titel'
+      - handle: treffen_text
+        field:
+          type: textarea
+          display: 'Nächstes Treffen: Text'
+      - handle: fusszeile_text
+        field:
+          type: textarea
+          display: Text in der Fußzeile
+      - handle: fusszeile_hinweis
+        field:
+          type: text
+          display: Kleine Zeile ganz unten

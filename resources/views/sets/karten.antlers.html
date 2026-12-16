@@ -1,0 +1,17 @@
+<section class="section{{ if hellblau }} section--sky{{ /if }}">
+<div class="wrap">
+<div class="head">
+{{ if titel }}<h2 class="h2">{{ titel }}</h2>{{ /if }}
+{{ if link_text }}<a class="link" href="{{ link :to="link_url" }}">{{ link_text }}</a>{{ elseif hinweis }}<span class="mono" style="font-size:13px;color:var(--muted)">{{ hinweis }}</span>{{ /if }}
+</div>
+{{ if eigene }}
+<div class="cards">
+{{ eigene }}<a class="card" href="{{ link :to="ziel" }}"><span class="card__code">{{ code }}</span><span class="card__title">{{ titel }}</span><span class="card__text">{{ text }}</span></a>
+{{ /eigene }}</div>
+{{ else }}
+<div class="cards cards--4">
+{{ collection:modelle }}<a class="card" href="{{ url }}"><span class="card__code">{{ kuerzel }}</span><span class="card__title">{{ kartentitel }}</span><span class="card__text">{{ kartentext }}</span></a>
+{{ /collection:modelle }}</div>
+{{ /if }}
+</div>
+</section>

@@ -1,0 +1,12 @@
+<section class="section{{ if hellblau }} section--sky{{ /if }}"{{ if anker }} id="{{ anker }}"{{ /if }}>
+<div class="wrap split">
+{{ if bild_links }}{{ partial:sets/_foto }}{{ /if }}
+<div>
+{{ if eyebrow }}<p class="eyebrow">{{ eyebrow }}</p>{{ /if }}
+{{ if titel }}<h2 class="h2" style="margin-bottom:24px">{{ titel }}</h2>{{ /if }}
+<div class="text">{{ text | verweise }}</div>
+{{ if link_text }}<a class="link" href="{{ link :to="link_url" }}">{{ link_text }}</a>{{ /if }}
+</div>
+{{ unless bild_links }}{{ partial:sets/_foto }}{{ /unless }}
+</div>
+</section>

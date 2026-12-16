@@ -1,0 +1,4 @@
+{{ if bild }}<figure style="margin:0">
+{{ bild }}<img src="{{ url }}" srcset="{{ glide:url width="800" }} 800w, {{ url }} 2000w" sizes="(max-width:900px) 100vw, 50vw" alt="{{ alt ?? bildtext ?? titel }}" loading="lazy">{{ /bild }}
+{{ if bildtext }}<figcaption style="margin-top:12px;font-size:14px;color:var(--muted)">{{ bildtext }}</figcaption>{{ /if }}
+</figure>{{ /if }}

@@ -1,0 +1,5 @@
+<figure class="bleed{{ if kurz }} bleed--short{{ /if }}">
+{{ bild }}<img src="{{ url }}" srcset="{{ glide:url width="800" }} 800w, {{ url }} 2000w" sizes="100vw" alt="{{ alt ?? credit ?? '' }}"{{ if position }} style="object-position:{{ position }}"{{ /if }}>{{ /bild }}
+{{ if zitat }}<blockquote class="bleed__quote"><p>{{ zitat }}</p>{{ if zitat_quelle }}<footer>{{ zitat_quelle }}</footer>{{ /if }}</blockquote>{{ /if }}
+{{ if credit }}<figcaption class="credit{{ if bild:filename == 'welle' }} credit--left{{ /if }}">{{ credit }}</figcaption>{{ /if }}
+</figure>

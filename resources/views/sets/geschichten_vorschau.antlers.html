@@ -1,0 +1,11 @@
+<section class="section{{ if hellblau }} section--sky{{ /if }}">
+<div class="wrap">
+<div class="head">
+<h2 class="h2">{{ titel }}</h2>
+{{ if button_text }}<a class="btn btn--ghost" href="{{ link :to="button_link" }}">{{ button_text }}</a>{{ /if }}
+</div>
+<div class="tiles">
+{{ collection:geschichten limit="3" }}<a class="tile" href="{{ url }}">{{ bild }}<img src="{{ glide:url width="800" }}" alt="{{ bildtext ?? title }}" loading="lazy">{{ /bild }}<span class="tile__meta">{{ eyebrow }}</span><span class="tile__title">{{ title }}</span></a>
+{{ /collection:geschichten }}</div>
+</div>
+</section>

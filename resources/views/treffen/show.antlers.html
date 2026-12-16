@@ -1,0 +1,36 @@
+<section class="hero">
+<div class="wrap">
+<div class="hero__main">
+<p class="breadcrumb"><a href="{{ link to="/treffen" }}">Shark-Treffen</a> / {{ jahr }}</p>
+<h1 class="display">{{ title }}</h1>
+</div>
+<div class="hero__side">
+<p class="mono" style="margin:0;font-size:13px;color:var(--muted)">{{ nr }}. SHARK-TREFFEN · {{ datum | upper }}{{ if kennung }} · {{ kennung }}{{ /if }}</p>
+<div class="lead">{{ text }}</div>
+</div>
+</div>
+</section>
+<section style="padding-bottom:var(--section)">
+<div class="wrap">
+{{ if galerie }}
+<div class="gallery">
+{{ galerie }}<figure{{ if breit }} class="wide"{{ /if }}>{{ bild }}<a href="{{ url }}" data-full="{{ url }}" data-caption="{{ text }}"><img src="{{ glide:url width="1200" }}" alt="{{ text }}" loading="lazy"></a>{{ /bild }}<figcaption>{{ text }}</figcaption></figure>
+{{ /galerie }}</div>
+{{ else }}
+{{ bild }}<img src="{{ url }}" srcset="{{ glide:url width="800" }} 800w, {{ url }} 2000w" sizes="100vw" alt="{{ title }}" style="width:100%;max-height:720px;object-fit:cover">{{ /bild }}
+<p class="spec-note">Weitere Bilder und Berichte zu diesem Treffen folgen.</p>
+{{ /if }}
+</div>
+</section>
+{{ if video_id }}
+<section class="section section--sky">
+<div class="wrap split">
+{{ partial:sets/_video youtube_id="{video_id}" titel="{video_titel}" :vorschau="video_vorschau" }}
+<div>
+<p class="eyebrow">Film</p>
+<h2 class="h2" style="margin-bottom:16px">{{ video_titel }}</h2>
+<p class="text">{{ video_text }}</p>
+</div>
+</div>
+</section>
+{{ /if }}
